@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Chicken Coop for Meat Chickens: Space per Bird</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://chickencoopcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Best Chicken Coop for Meat Chickens: Space per Bird">
+<meta name="twitter:description" content="Virginia Tech lists 3 to 4 sq ft inside per meat-type chicken; UMaine puts pasture tractors at 1.5 sq ft per bird. Size a coop or tractor for meat birds.">
+<meta name="description" content="Virginia Tech lists 3 to 4 sq ft inside per meat-type chicken; UMaine puts pasture tractors at 1.5 sq ft per bird. Size a coop or tractor for meat birds.">
+<link rel="canonical" href="https://chickencoopcalc.com/best-chicken-coop-for-meat-chickens.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Best Chicken Coop for Meat Chickens: Space per Bird">
+<meta property="og:description" content="Virginia Tech lists 3 to 4 sq ft inside per meat-type chicken; UMaine puts pasture tractors at 1.5 sq ft per bird. Size a coop or tractor for meat birds.">
+<meta property="og:url" content="https://chickencoopcalc.com/best-chicken-coop-for-meat-chickens.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Chicken Coop for Meat Chickens: Space per Bird",
+  "description": "Virginia Tech lists 3 to 4 sq ft inside per meat-type chicken; UMaine puts pasture tractors at 1.5 sq ft per bird. Size a coop or tractor for meat birds.",
+  "url": "https://chickencoopcalc.com/best-chicken-coop-for-meat-chickens.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chickencoopcalc.com/best-chicken-coop-for-meat-chickens.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://chickencoopcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ChickenCoopCalc",
+    "url": "https://chickencoopcalc.com/"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://chickencoopcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Questions",
+      "item": "https://chickencoopcalc.com/topics.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Best chicken coop for meat chickens",
+      "item": "https://chickencoopcalc.com/best-chicken-coop-for-meat-chickens.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">ChickenCoopCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="winter-coop-heat-lamp-guide.html">Winter heat</a>
+    <a href="chicken-coop-lighting-for-egg-production.html">Egg-laying light</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>Best Chicken Coop for Meat Chickens: Space per Bird</h1>
+<p class="sub">A stationary coop and run, or a portable pasture tractor. Every figure names its extension source.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 8, 2026.</p>
+
+<div class="answer-box"><strong>Quick answer:</strong> The best chicken coop for meat chickens depends on how you house them. <a href="https://pubs.ext.vt.edu/2902/2902-1092/2902-1092.html">Virginia Tech</a> lists 3 to 4 square feet inside and 10 square feet of outside run per meat-type chicken. <a href="https://extension.umaine.edu/publications/2214e/">University of Maine Extension</a> says pasture-based chickens in a portable tractor need 1.5 square feet per bird. Virginia Tech adds that meat-type birds do not require nest boxes.</div>
+
+<h2>Meat-bird housing sizer</h2>
+<p>Enter how many meat birds you will raise at once and pick the housing. A stationary coop uses Virginia Tech's Table 1 row for meat-type chickens; a pasture tractor uses University of Maine's 1.5 sq ft per bird.</p>
+<div class="card">
+<div class="field"><label for="mbN">Meat birds</label><input id="mbN" type="number" min="1" step="1" value="25"></div>
+<div class="field"><label for="mbK">Housing</label><select id="mbK"><option value="c" selected>Stationary coop with run</option><option value="t">Portable pasture tractor</option></select></div>
+<div class="ans" id="mbO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var N = document.getElementById("mbN"), K = document.getElementById("mbK"), out = document.getElementById("mbO");
+  function f(n) { return (Math.round(n * 10) / 10).toLocaleString("en-US"); }
+  function u() {
+    var n = parseInt(N.value, 10), s = "";
+    if (!(n > 0)) { out.innerHTML = "<p>Enter the number of birds.</p>"; return; }
+    if (K.value === "c") {
+      s += "<p class=\"big\">" + f(n * 3) + " to " + f(n * 4) + " sq ft inside</p><p>Plus " + f(n * 10) + " sq ft of outside run (derived: " + n + " × 3–4 sq ft inside and " + n + " × 10 sq ft outside, Virginia Tech Table 1, meat-type chickens).</p>";
+    } else {
+      s += "<p class=\"big\">" + f(n * 1.5) + " sq ft of tractor floor</p><p>Derived: " + n + " × 1.5 sq ft per bird (University of Maine). UMaine's examples: a Salatin-style tractor, about 10 × 12 ft and 2 ft high, holds about 80 birds; a Suscovich-style A-frame, about 5.5 × 10 ft and 5.5 ft tall, holds 36.</p>";
+      var sal = Math.ceil(n / 80), sus = Math.ceil(n / 36);
+      s += "<p>For " + n + " birds that is " + sal + " Salatin-style tractor" + (sal > 1 ? "s" : "") + " or " + sus + " Suscovich-style tractor" + (sus > 1 ? "s" : "") + " at UMaine's counts (derived).</p>";
+    }
+    s += "<p class=\"small\">Virginia Tech: “Meat-type birds do not require nest boxes.” Fast-growing birds may not use normal perches; it suggests elevated platforms, and says even low platforms 3 inches off the ground beat no perch space.</p>";
+    out.innerHTML = s;
+  }
+  N.addEventListener("input", u); K.addEventListener("change", u); u();
+})();
+</script>
+
+<h2>Stationary coop or pasture tractor</h2>
+<div class="tbl-wrap">
+<table>
+<tr><th>Housing</th><th>Space per bird</th><th>Source</th></tr>
+<tr><td>Stationary coop, inside</td><td>3–4 sq ft</td><td>Virginia Tech, Table 1 (meat-type chickens)</td></tr>
+<tr><td>Stationary coop, outside run</td><td>10 sq ft</td><td>Virginia Tech, Table 1 (meat-type chickens)</td></tr>
+<tr><td>Pasture tractor</td><td>1.5 sq ft</td><td>University of Maine, Bulletin #2214</td></tr>
+</table>
+</div>
+<p>University of Maine describes a tractor as a small mobile structure that shades the birds, keeps them dry, gives a windbreak and protects them from predators while giving them pasture. It moves the tractor every few days at first, then daily, then twice a day in the last weeks. In predator country it suggests electric net fencing around the tractor field.</p>
+<p class="small">Sources: <a href="https://pubs.ext.vt.edu/2902/2902-1092/2902-1092.html">Virginia Tech Extension, Small-scale Poultry Housing</a>; <a href="https://extension.umaine.edu/publications/2214e/">University of Maine Cooperative Extension, Bulletin #2214, A Quick Guide to Raising Pastured Broilers in Maine</a>. Both read December 8, 2026.</p>
+
+<h2>Plan the rest of the setup</h2>
+<p>See every space figure, with its extension source, in the <a href="poultry-space-requirements-data.html">poultry space requirements data</a>. Comparing with layers? Use the <a href="chicken-coop-size-by-flock.html">chicken coop size by flock chart</a>. Plan the outside space with <a href="how-big-should-a-chicken-run-be.html">how big should a chicken run be</a>.</p>
+<p>Roost or platform space per bird is on <a href="how-much-roost-space-per-chicken.html">how much roost space per chicken</a>. Adding an automatic door? See the <a href="best-chicken-coop-with-automatic-door.html">best chicken coop with an automatic door</a>.</p>
+
+<h2>Limits</h2>
+<p>These are space figures from two extension publications, not a building plan. This page does not pick or price a coop or tractor.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Virginia Tech Extension, “Small-scale Poultry Housing.” <a href="https://pubs.ext.vt.edu/2902/2902-1092/2902-1092.html">https://pubs.ext.vt.edu/2902/2902-1092/2902-1092.html</a>. Read December 8, 2026.</li>
+<li>University of Maine Cooperative Extension, Bulletin #2214, “A Quick Guide to Raising Pastured Broilers in Maine.” <a href="https://extension.umaine.edu/publications/2214e/">https://extension.umaine.edu/publications/2214e/</a>. Read December 8, 2026.</li>
+</ul>
+</main>
+<footer>Built by <a href="/about.html">Jeremy Panasuk</a> · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

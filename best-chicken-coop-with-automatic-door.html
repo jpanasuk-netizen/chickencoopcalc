@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Chicken Coop with an Automatic Door: Opening Size</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://chickencoopcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Best Chicken Coop with an Automatic Door: Opening Size">
+<meta name="twitter:description" content="Wyoming Extension uses a pop hole about 12 by 12 inches and a 13 by 13 inch sliding door. Plan the opening, timer and power for an automatic coop door.">
+<meta name="description" content="Wyoming Extension uses a pop hole about 12 by 12 inches and a 13 by 13 inch sliding door. Plan the opening, timer and power for an automatic coop door.">
+<link rel="canonical" href="https://chickencoopcalc.com/best-chicken-coop-with-automatic-door.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Best Chicken Coop with an Automatic Door: Opening Size">
+<meta property="og:description" content="Wyoming Extension uses a pop hole about 12 by 12 inches and a 13 by 13 inch sliding door. Plan the opening, timer and power for an automatic coop door.">
+<meta property="og:url" content="https://chickencoopcalc.com/best-chicken-coop-with-automatic-door.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Chicken Coop with an Automatic Door: Opening Size and Timer",
+  "description": "Wyoming Extension uses a pop hole about 12 by 12 inches and a 13 by 13 inch sliding door. Plan the opening, timer and power for an automatic coop door.",
+  "url": "https://chickencoopcalc.com/best-chicken-coop-with-automatic-door.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chickencoopcalc.com/best-chicken-coop-with-automatic-door.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://chickencoopcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ChickenCoopCalc",
+    "url": "https://chickencoopcalc.com/"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://chickencoopcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Questions",
+      "item": "https://chickencoopcalc.com/topics.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Best chicken coop with automatic door",
+      "item": "https://chickencoopcalc.com/best-chicken-coop-with-automatic-door.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">ChickenCoopCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="winter-coop-heat-lamp-guide.html">Winter heat</a>
+    <a href="chicken-coop-lighting-for-egg-production.html">Egg-laying light</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>Best Chicken Coop with an Automatic Door: Opening Size and Timer</h1>
+<p class="sub">Plan the opening, the sliding door, the timer and the power. No product or brand picks.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 8, 2026.</p>
+
+<div class="answer-box"><strong>Quick answer:</strong> The best chicken coop with an automatic door starts with the opening. <a href="https://www.uwyo.edu/barnbackyard/_files/documents/magazine/2012/spring/042012bbchickendoor.pdf">University of Wyoming Extension</a> says a hole about 12 by 12 inches is usually enough, and the sliding door should be a bit larger, about 13 by 13 inches. Set the timer to open at sunrise and close half an hour before sunset.</div>
+
+<h2>Automatic-door fit checker</h2>
+<p>Enter your coop's existing pop-hole size and pick how the door will be powered. The checker compares the opening with the University of Wyoming Extension figures and prints the timer rule and the winter check from the same article.</p>
+<div class="card">
+<div class="row2">
+<div class="field"><label for="adW">Pop-hole width (inches)</label><input id="adW" type="number" min="1" step="0.5" value="12"></div>
+<div class="field"><label for="adH">Pop-hole height (inches)</label><input id="adH" type="number" min="1" step="0.5" value="12"></div>
+</div>
+<div class="field"><label for="adP">Power</label><select id="adP"><option value="m" selected>Mains power at the coop</option><option value="b">Battery pack</option><option value="s">Battery pack and solar panel</option></select></div>
+<div class="ans" id="adO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var W = document.getElementById("adW"), H = document.getElementById("adH"), P = document.getElementById("adP"), out = document.getElementById("adO");
+  function u() {
+    var w = parseFloat(W.value), h = parseFloat(H.value), s = "";
+    if (!(w > 0 && h > 0)) { out.innerHTML = "<p>Enter the opening width and height.</p>"; return; }
+    if (w >= 12 && h >= 12) s += "<p class=\"big\">Opening fits</p><p>" + w + " × " + h + " in is at least the “about 12 inches x 12 inches” Wyoming Extension calls “usually sufficient.”</p>";
+    else s += "<p class=\"big\">Opening is small</p><p>" + w + " × " + h + " in is under the about 12 × 12 in hole Wyoming Extension calls usually sufficient; you may need to cut it larger.</p>";
+    s += "<p><strong>Sliding door:</strong> about " + (w + 1) + " × " + (h + 1) + " in (derived: Wyoming Extension's door is “just a bit larger than the original hole,” 13 × 13 in for a 12 × 12 in hole), with about a ¼-inch gap on either side inside the rails.</p>";
+    s += "<p><strong>Opener bracket:</strong> Wyoming Extension's install notes say it “should be mounted the height of the door plus 10 inches above the door.” Follow your opener's manual.</p>";
+    s += "<p><strong>Power:</strong> " + (P.value === "m" ? "make sure the coop has a power supply (Wyoming Extension's step 1)." : "Wyoming Extension names a battery pack and solar panel as the alternative to a power supply at the coop.") + "</p>";
+    s += "<p><strong>Timer:</strong> open at sunrise and close half an hour before sunset, and reset the times as sunrise and sunset shift through the year.</p>";
+    s += "<p class=\"small\">Winter check: “Periodically check to make sure the door is working well and isn't hindered by snow or ice in the winter.”</p>";
+    out.innerHTML = s;
+  }
+  [W, H].forEach(function (e) { e.addEventListener("input", u); }); P.addEventListener("change", u); u();
+})();
+</script>
+
+<h2>What Wyoming Extension's install notes say</h2>
+<div class="tbl-wrap">
+<table>
+<tr><th>Step</th><th>Extension guidance</th></tr>
+<tr><td>Power</td><td>Make sure the coop has a power supply; “another alternative is using a battery pack and solar panel.”</td></tr>
+<tr><td>Opening</td><td>“A hole about 12 inches x 12 inches is usually sufficient.”</td></tr>
+<tr><td>Rails</td><td>Two 2 × 4 side rails about 14 inches long, rabbeted so the door slides between them.</td></tr>
+<tr><td>Door</td><td>“Just a bit larger than the original hole, so 13 inches by 13 inches should work,” of plywood or another strong but lightweight material, with about a ¼-inch gap on either side.</td></tr>
+<tr><td>Timer</td><td>Open and close “generally at sunrise and half an hour before sunset”; check local times through the year.</td></tr>
+<tr><td>Upkeep</td><td>Check the door is not “hindered by snow or ice in the winter.”</td></tr>
+</table>
+</div>
+<p class="small">Source: <a href="https://www.uwyo.edu/barnbackyard/_files/documents/magazine/2012/spring/042012bbchickendoor.pdf">University of Wyoming Extension, Barnyards &amp; Backyards, Spring 2012, “How not to be at your chicken's beck and call”</a>, read December 8, 2026.</p>
+
+<h2>Plan the rest of the coop</h2>
+<p>Start with the floor area your flock needs in the <a href="chicken-coop-size-by-flock.html">chicken coop size by flock chart</a>. An automatic door is one predator step; see the full checklist on <a href="best-chicken-coop-to-keep-out-predators.html">best chicken coop to keep out predators</a>. Cover vents and openings with the right mesh: <a href="what-size-hardware-cloth-for-chicken-coop.html">what size hardware cloth for a chicken coop</a>.</p>
+<p>Plan the outdoor space too with <a href="how-big-should-a-chicken-run-be.html">how big should a chicken run be</a>. Raising meat birds instead? See the <a href="best-chicken-coop-for-meat-chickens.html">best chicken coop for meat chickens</a>.</p>
+
+<h2>Limits</h2>
+<p>The sizes here come from one extension article's install of an automatic door on an existing coop. Follow your opener's own manual for travel, lift and mounting. This page does not pick or price a door opener.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>University of Wyoming Extension, Barnyards &amp; Backyards, Spring 2012, “How not to be at your chicken's beck and call.” <a href="https://www.uwyo.edu/barnbackyard/_files/documents/magazine/2012/spring/042012bbchickendoor.pdf">https://www.uwyo.edu/barnbackyard/_files/documents/magazine/2012/spring/042012bbchickendoor.pdf</a>. Read December 8, 2026.</li>
+</ul>
+</main>
+<footer>Built by <a href="/about.html">Jeremy Panasuk</a> · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
