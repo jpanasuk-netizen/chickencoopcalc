@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Chicken Coop for a Small Backyard: Space Per Hen</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://chickencoopcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Best Chicken Coop for a Small Backyard: Space Per Hen">
+<meta name="twitter:description" content="Best chicken coop for a small backyard? eXtension: 3-4 sq ft per hen inside and 10 outside, though that is often impractical in town. Fit your yard.">
+<meta name="description" content="Best chicken coop for a small backyard? eXtension: 3-4 sq ft per hen inside and 10 outside, though that is often impractical in town. Fit your yard.">
+<link rel="canonical" href="https://chickencoopcalc.com/best-chicken-coop-for-small-backyard.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Best Chicken Coop for a Small Backyard: Space Per Hen">
+<meta property="og:description" content="Best chicken coop for a small backyard? eXtension: 3-4 sq ft per hen inside and 10 outside, though that is often impractical in town. Fit your yard.">
+<meta property="og:url" content="https://chickencoopcalc.com/best-chicken-coop-for-small-backyard.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Chicken Coop for a Small Backyard",
+  "description": "Best chicken coop for a small backyard? eXtension: 3-4 sq ft per hen inside and 10 outside, though that is often impractical in town. Fit your yard.",
+  "url": "https://chickencoopcalc.com/best-chicken-coop-for-small-backyard.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chickencoopcalc.com/best-chicken-coop-for-small-backyard.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://chickencoopcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ChickenCoopCalc",
+    "url": "https://chickencoopcalc.com/"
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://chickencoopcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Questions",
+      "item": "https://chickencoopcalc.com/topics.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Best chicken coop for a small backyard",
+      "item": "https://chickencoopcalc.com/best-chicken-coop-for-small-backyard.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">ChickenCoopCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="winter-coop-heat-lamp-guide.html">Winter heat</a>
+    <a href="chicken-coop-lighting-for-egg-production.html">Egg-laying light</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>Best Chicken Coop for a Small Backyard</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 15, 2026.</p>
+<p class="sub">Size by hen count, then see how far your yard falls short of the outdoor target. No product picks and no city rules quoted.</p>
+
+<div class="answer-box"><strong>Quick answer:</strong> The best chicken coop for a small backyard is sized by hen count. The <a href="https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/">eXtension small-flock guide</a> recommends at least 3 to 4 square feet per laying hen indoors and 10 square feet outdoors, but says those outdoor densities are not practical in urban settings. A smaller run can work if managed; it can lose its plants and turn muddy.</div>
+
+<h2>Small-yard fit check</h2>
+<p>Enter your hens (1 to 10) and the yard area you can give the run. The check prints the indoor area at 3 to 4 square feet per hen, eXtension's 10 square feet per hen outdoor target, and how short your run falls.</p>
+<div class="card">
+<div class="field"><label for="sbN">Laying hens (1 to 10)</label><input id="sbN" type="number" min="1" max="10" step="1" value="4"></div>
+<div class="field"><label for="sbY">Yard area for the run (sq ft)</label><input id="sbY" type="number" min="0" step="1" value="24"></div>
+<div class="ans" id="sbO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var N = document.getElementById("sbN"), Y = document.getElementById("sbY"), out = document.getElementById("sbO");
+  function u() {
+    var n = Math.round(parseFloat(N.value)), y = parseFloat(Y.value), s = "";
+    if (!(n >= 1 && n <= 10)) { out.innerHTML = "<p>Enter 1 to 10 hens.</p>"; return; }
+    var tgt = n * 10;
+    s += "<p class=\"big\">Coop floor: " + (n * 3) + " to " + (n * 4) + " sq ft</p>";
+    s += "<p>Indoor: " + n + " × 3 to 4 sq ft. Outdoor target: " + n + " × 10 = " + tgt + " sq ft (eXtension).</p>";
+    if (y >= 0) {
+      if (y >= tgt) s += "<p>Your " + y + " sq ft run meets the 10 sq ft per hen target.</p>";
+      else s += "<p><strong>Short by " + (tgt - y) + " sq ft</strong> (" + tgt + " − " + y + ", derived), or " + (y / n).toFixed(1) + " sq ft per hen. eXtension says smaller runs are possible but the management of the outdoor run is key.</p>";
+    }
+    s += "<p class=\"small\">Check your city or county rules on hen numbers and coop setbacks before you build.</p>";
+    out.innerHTML = s;
+  }
+  [N, Y].forEach(function (e) { e.addEventListener("input", u); }); u();
+})();
+</script>
+
+<h2>Managing a smaller run</h2>
+<p>eXtension's guide, in its own words:</p>
+<ul>
+<li>“Smaller sized runs are possible but the management of the outdoor run is key. It will quickly be denuded of any plant material and could become muddy during wet weather.”</li>
+<li>“It is important that the run is located in a well-drained area.”</li>
+</ul>
+<p>In practice that means picking the best-drained spot in the yard and planning for bare ground rather than grass.</p>
+
+<h2>Plan the coop and run</h2>
+<p>For exactly six hens, see <a href="how-big-should-a-chicken-coop-be-for-6-hens.html">how big a chicken coop should be for 6 hens</a>. Pick your flock size in the <a href="chicken-coop-size-by-flock.html">chicken coop size by flock chart</a>. Plan the run with <a href="how-big-should-a-chicken-run-be.html">how big a chicken run should be</a>.</p>
+<p>Comparing coops for six hens? Read <a href="best-chicken-coops-for-6-hens.html">best chicken coops for 6 hens</a>. Letting them roam instead? See the <a href="best-chicken-coop-for-free-range-chickens.html">best chicken coop for free range chickens</a>.</p>
+
+<h2>Limits</h2>
+<p>This page uses eXtension's published space figures. It does not quote any city's rules; local rules vary, so check yours. It does not pick a coop.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>eXtension, “Space Allowances in Housing for Small and Backyard Poultry Flocks”. <a href="https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/">https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/</a>. Read December 15, 2026.</li>
+</ul>
+</main>
+<footer>Built by <a href="/about.html">Jeremy Panasuk</a> · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
