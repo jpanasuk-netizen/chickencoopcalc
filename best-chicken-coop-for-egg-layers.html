@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Chicken Coop for Egg Layers: Space and Nests</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://chickencoopcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Best Chicken Coop for Egg Layers: Space and Nests">
+<meta name="twitter:description" content="Best chicken coop for egg layers: Penn State lists 1.5 sq ft inside and 8 sq ft of run per hen, and Poultry Extension recommends 3 to 4 and 10.">
+<meta name="description" content="Best chicken coop for egg layers: Penn State lists 1.5 sq ft inside and 8 sq ft of run per hen, and Poultry Extension recommends 3 to 4 and 10.">
+<link rel="canonical" href="https://chickencoopcalc.com/best-chicken-coop-for-egg-layers.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Best Chicken Coop for Egg Layers: Space and Nests">
+<meta property="og:description" content="Best chicken coop for egg layers: Penn State lists 1.5 sq ft inside and 8 sq ft of run per hen, and Poultry Extension recommends 3 to 4 and 10.">
+<meta property="og:url" content="https://chickencoopcalc.com/best-chicken-coop-for-egg-layers.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Chicken Coop for Egg Layers",
+  "description": "Best chicken coop for egg layers: Penn State lists 1.5 sq ft inside and 8 sq ft of run per hen, and Poultry Extension recommends 3 to 4 and 10.",
+  "url": "https://chickencoopcalc.com/best-chicken-coop-for-egg-layers.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chickencoopcalc.com/best-chicken-coop-for-egg-layers.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://chickencoopcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ChickenCoopCalc",
+    "url": "https://chickencoopcalc.com/"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://chickencoopcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Questions",
+      "item": "https://chickencoopcalc.com/topics.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Best chicken coop for egg layers",
+      "item": "https://chickencoopcalc.com/best-chicken-coop-for-egg-layers.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">ChickenCoopCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="winter-coop-heat-lamp-guide.html">Winter heat</a>
+    <a href="chicken-coop-lighting-for-egg-production.html">Egg-laying light</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>Best Chicken Coop for Egg Layers</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 22, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> The best chicken coop for egg layers needs floor space, run space, and nests. Penn State and Maryland Extension list a minimum of 1.5 sq ft inside and 8 sq ft of run per laying hen. The Poultry Extension guide recommends 3 to 4 sq ft indoors and 10 sq ft outdoors. One nesting box per 4 to 5 hens.</div>
+
+<h2>Layer-space calculator</h2>
+<p>Enter your number of laying hens. The calculator returns inside floor space and run space at both published rates on our <a href="poultry-space-requirements-data.html">poultry space requirements table</a>: the Penn State and University of Maryland Extension minimum, and the Poultry Extension recommendation. It also returns nesting boxes at one per 4 to 5 hens. It does not rank coop products.</p>
+<div class="card">
+<div class="field"><label for="elN">Laying hens</label><input id="elN" type="number" min="1" step="1" value="6"></div>
+<div class="ans" id="elO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var N = document.getElementById("elN"), out = document.getElementById("elO");
+  function g(x) { return (Math.round(x * 10) / 10).toLocaleString("en-US"); }
+  function u() {
+    var n = Math.round(parseFloat(N.value)), s = "";
+    if (!(n >= 1)) { out.innerHTML = "<p>Enter the number of laying hens.</p>"; return; }
+    s += "<p class=\"big\">" + n + " laying hens</p>";
+    s += "<table><tr><th>Allowance</th><th class=\"num\">Inside</th><th class=\"num\">Run</th></tr>";
+    s += "<tr><td>Penn State and Maryland Extension minimum (1.5 and 8 sq ft per hen)</td><td class=\"num\">" + g(n * 1.5) + " sq ft</td><td class=\"num\">" + g(n * 8) + " sq ft</td></tr>";
+    s += "<tr><td>Poultry Extension recommendation (3 to 4 and 10 sq ft per hen)</td><td class=\"num\">" + g(n * 3) + " to " + g(n * 4) + " sq ft</td><td class=\"num\">" + g(n * 10) + " sq ft</td></tr></table>";
+    s += "<p>Nesting boxes at one per 4 to 5 hens: " + Math.ceil(n / 5) + " to " + Math.ceil(n / 4) + " (derived: hens divided by 5 and by 4, rounded up).</p>";
+    s += "<p class=\"small\">Floor and run areas are derived: hens times each published rate.</p>";
+    out.innerHTML = s;
+  }
+  N.addEventListener("input", u); u();
+})();
+</script>
+
+<h2>Two published space allowances, side by side</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Source</th><th>Inside, per laying hen</th><th>Run, per laying hen</th></tr>
+<tr><td>Penn State and University of Maryland Extension (minimum)</td><td>1.5 sq ft</td><td>8 sq ft</td></tr>
+<tr><td>National Poultry Extension guide (recommendation)</td><td>3 to 4 sq ft</td><td>10 sq ft</td></tr>
+</table></div>
+<p>The extension minimum is a floor, not a target. The Poultry Extension recommendation gives each hen more room indoors and outdoors. Coop roundups tend to rank coop styles; this page sizes the coop from these allowances instead.</p>
+<p class="small">Source: our <a href="poultry-space-requirements-data.html">poultry space requirements data</a>, which cites Penn State Extension, University of Maryland Extension and Poultry Extension. Read December 22, 2026.</p>
+
+<h2>Nesting boxes for layers</h2>
+<p>Our nesting page gives the rule as “one nesting box per 4 to 5 hens.” Its chart uses one box per 4 hens for the standard column, the tighter end of that range.</p>
+
+<h2>Plan the rest of the coop</h2>
+<p>Flock-size floor area is on the <a href="chicken-coop-size-by-flock.html">chicken coop size by flock chart</a>. Nest count is on <a href="how-many-nesting-boxes-per-chicken.html">how many nesting boxes per chicken</a>. Roost length is on <a href="how-much-roost-space-per-chicken.html">how much roost space per chicken</a>. Day length for laying is on <a href="chicken-coop-lighting-for-egg-production.html">chicken coop lighting for egg production</a>.</p>
+
+<h2>Limits</h2>
+<p>This page uses published extension space allowances and our nesting rule. It does not rank or recommend coop products. Local rules on flock size and coop placement vary, so check yours.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>ChickenCoopCalc, <a href="poultry-space-requirements-data.html">poultry space requirements per bird</a> (citing Penn State Extension, University of Maryland Extension and Poultry Extension). Read December 22, 2026.</li>
+<li>ChickenCoopCalc, <a href="how-many-nesting-boxes-per-chicken.html">how many nesting boxes per chicken</a>. Read December 22, 2026.</li>
+</ul>
+</main>
+<footer>Built by <a href="/about.html">Jeremy Panasuk</a> · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

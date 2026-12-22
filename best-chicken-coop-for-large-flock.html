@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Chicken Coop for a Large Flock: Size by Bird</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://chickencoopcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Best Chicken Coop for a Large Flock: Size by Bird">
+<meta name="twitter:description" content="Best chicken coop for a large flock: this site uses 4 sq ft of coop and 10 sq ft of run per standard bird, so 20 birds need 80 and 200 sq ft.">
+<meta name="description" content="Best chicken coop for a large flock: this site uses 4 sq ft of coop and 10 sq ft of run per standard bird, so 20 birds need 80 and 200 sq ft.">
+<link rel="canonical" href="https://chickencoopcalc.com/best-chicken-coop-for-large-flock.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Best Chicken Coop for a Large Flock: Size by Bird">
+<meta property="og:description" content="Best chicken coop for a large flock: this site uses 4 sq ft of coop and 10 sq ft of run per standard bird, so 20 birds need 80 and 200 sq ft.">
+<meta property="og:url" content="https://chickencoopcalc.com/best-chicken-coop-for-large-flock.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Chicken Coop for a Large Flock",
+  "description": "Best chicken coop for a large flock: this site uses 4 sq ft of coop and 10 sq ft of run per standard bird, so 20 birds need 80 and 200 sq ft.",
+  "url": "https://chickencoopcalc.com/best-chicken-coop-for-large-flock.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chickencoopcalc.com/best-chicken-coop-for-large-flock.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://chickencoopcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ChickenCoopCalc",
+    "url": "https://chickencoopcalc.com/"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://chickencoopcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Questions",
+      "item": "https://chickencoopcalc.com/topics.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Best chicken coop for a large flock",
+      "item": "https://chickencoopcalc.com/best-chicken-coop-for-large-flock.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">ChickenCoopCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="winter-coop-heat-lamp-guide.html">Winter heat</a>
+    <a href="chicken-coop-lighting-for-egg-production.html">Egg-laying light</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>Best Chicken Coop for a Large Flock</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 22, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> The best chicken coop for a large flock is sized by bird count. This site uses 4 sq ft of coop and 10 sq ft of run per standard bird, so 20 birds need 80 sq ft of coop and 200 sq ft of run. The nesting chart lists 5 boxes for 20 hens.</div>
+
+<h2>Flock-size scaler</h2>
+<p>Enter your bird count. The scaler multiplies it by this site's standard-bird allowance, 4 sq ft of coop and 10 sq ft of run, and shows nesting boxes at one per 4 hens, the standard column of our nesting chart. For bantams, this site's rates are lower; see the note under the result.</p>
+<div class="card">
+<div class="field"><label for="lfN">Standard birds</label><input id="lfN" type="number" min="1" step="1" value="20"></div>
+<div class="ans" id="lfO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var N = document.getElementById("lfN"), out = document.getElementById("lfO");
+  function f(x) { return Math.round(x).toLocaleString("en-US"); }
+  function u() {
+    var n = Math.round(parseFloat(N.value)), s = "";
+    if (!(n >= 1)) { out.innerHTML = "<p>Enter the number of birds.</p>"; return; }
+    s += "<p class=\"big\">Coop: " + f(n * 4) + " sq ft. Run: " + f(n * 10) + " sq ft</p>";
+    s += "<p>Coop: " + n + " × 4 = " + f(n * 4) + " sq ft. Run: " + n + " × 10 = " + f(n * 10) + " sq ft (derived).</p>";
+    s += "<p>Nesting boxes at one per 4 hens: " + Math.ceil(n / 4) + " (derived: birds divided by 4, rounded up).</p>";
+    s += "<p class=\"small\">Rates on this site's calculator are 4 sq ft of coop and 10 sq ft of run for a standard bird, and 2 and 8 for a bantam.</p>";
+    out.innerHTML = s;
+  }
+  N.addEventListener("input", u); u();
+})();
+</script>
+
+<h2>Matching coop size to flock</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Standard birds</th><th class="num">Coop at 4 sq ft per bird</th><th class="num">Run at 10 sq ft per bird</th></tr>
+<tr><td>12</td><td class="num">48 sq ft</td><td class="num">120 sq ft</td></tr>
+<tr><td>20</td><td class="num">80 sq ft</td><td class="num">200 sq ft</td></tr>
+<tr><td>30</td><td class="num">120 sq ft</td><td class="num">300 sq ft</td></tr>
+</table></div>
+<p>Each area is the bird count times the allowance (derived). Our homepage says it this way: “Rates on the drawing are this calculator's: 4 sq ft of coop and 10 sq ft of run for a standard bird, 2 and 8 for a bantam.”</p>
+
+<h2>Nesting boxes for a large flock</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Flock</th><th>Boxes (1 per 4)</th><th>Extra box for broody breeds</th></tr>
+<tr><td>12 hens</td><td>3</td><td>4</td></tr>
+<tr><td>20 hens</td><td>5</td><td>5</td></tr>
+</table></div>
+<p class="small">Source: our <a href="how-many-nesting-boxes-per-chicken.html">nesting box chart</a>, read December 22, 2026.</p>
+
+<h2>Walk-in coops and flock size</h2>
+<p>Large-coop roundups describe walk-in and kit coops, but they rarely turn a bird count into square feet with a stated allowance. Whatever style you choose, check its inside floor and run area against the scaler above.</p>
+
+<h2>Plan the rest of the coop</h2>
+<p>See the chart of <a href="chicken-coop-size-by-flock.html">chicken coop size by flock</a>. Nest boxes scale with the flock, on <a href="how-many-nesting-boxes-per-chicken.html">how many nesting boxes per chicken</a>. A bigger flock still needs roost length, on <a href="how-much-roost-space-per-chicken.html">how much roost space per chicken</a>. For meat birds, see <a href="best-chicken-coop-for-meat-chickens.html">best chicken coop for meat chickens</a>.</p>
+
+<h2>Limits</h2>
+<p>This page uses this site's standard-bird allowance and nesting chart. It does not rank coop products. Local rules on flock size and coop placement vary, so check yours.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>ChickenCoopCalc, <a href="/">chicken coop size calculator homepage</a> (standard-bird allowance of 4 sq ft coop and 10 sq ft run). Read December 22, 2026.</li>
+<li>ChickenCoopCalc, <a href="how-many-nesting-boxes-per-chicken.html">how many nesting boxes per chicken</a> (chart: 20 hens, 5 boxes). Read December 22, 2026.</li>
+</ul>
+</main>
+<footer>Built by <a href="/about.html">Jeremy Panasuk</a> · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
