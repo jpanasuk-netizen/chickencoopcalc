@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Chicken Coop for Four Chickens: Space and Nests</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://chickencoopcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Best Chicken Coop for Four Chickens: Space and Nests">
+<meta name="twitter:description" content="Best chicken coop for four chickens: at least 6 sq ft inside and 32 sq ft of run by Penn State&#x27;s minimum; 12-16 and 40 recommended.">
+<meta name="description" content="Best chicken coop for four chickens: at least 6 sq ft inside and 32 sq ft of run by Penn State&#x27;s minimum; 12-16 and 40 recommended.">
+<link rel="canonical" href="https://chickencoopcalc.com/best-chicken-coop-for-4-chickens.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Best Chicken Coop for Four Chickens: Space and Nests">
+<meta property="og:description" content="Best chicken coop for four chickens: at least 6 sq ft inside and 32 sq ft of run by Penn State&#x27;s minimum; 12-16 and 40 recommended.">
+<meta property="og:url" content="https://chickencoopcalc.com/best-chicken-coop-for-4-chickens.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Chicken Coop for Four Chickens",
+  "description": "Best chicken coop for four chickens: at least 6 sq ft inside and 32 sq ft of run by Penn State's minimum; 12-16 and 40 recommended.",
+  "url": "https://chickencoopcalc.com/best-chicken-coop-for-4-chickens.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chickencoopcalc.com/best-chicken-coop-for-4-chickens.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://chickencoopcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ChickenCoopCalc",
+    "url": "https://chickencoopcalc.com/"
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://chickencoopcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Questions",
+      "item": "https://chickencoopcalc.com/topics.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Best Chicken Coop for Four Chickens",
+      "item": "https://chickencoopcalc.com/best-chicken-coop-for-4-chickens.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">ChickenCoopCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="winter-coop-heat-lamp-guide.html">Winter heat</a>
+    <a href="chicken-coop-lighting-for-egg-production.html">Egg-laying light</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>Best Chicken Coop for Four Chickens</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 29, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> What is the best chicken coop for four chickens? One with at least 6 sq ft inside and 32 sq ft of run: the Penn State and Maryland minimum of 1.5 and 8 per laying hen, times four. The Poultry Extension recommends more, 12 to 16 sq ft inside and 40 outside. One nesting box covers them.</div>
+<h2>Small-flock space calculator</h2>
+<p>The calculator starts at 4 hens. It multiplies the number of hens by the Penn State and University of Maryland Extension minimum, by the Poultry Extension recommendation, and by this site's standard-bird allowance.</p>
+<div class="card">
+<div class="field"><label for="sfN">Laying hens</label><input id="sfN" type="number" min="1" step="1" value="4" inputmode="numeric"></div>
+<div class="ans" id="calcOut" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var N=document.getElementById("sfN"),out=document.getElementById("calcOut");
+  function g(x){return (Math.round(x*10)/10).toLocaleString("en-US");}
+  function u(){
+    var n=N.value.trim()===""?NaN:Number(N.value);
+    if(!Number.isInteger(n)||n<1){out.innerHTML="<p>Enter a whole number of laying hens, at least one.</p>";return;}
+    var s="<p class=\"big\">"+n+(n===1?" laying hen":" laying hens")+"</p>";
+    s+="<div class=\"tbl-wrap\"><table><tr><th>Allowance</th><th class=\"num\">Inside</th><th class=\"num\">Run</th></tr>";
+    s+="<tr><td>Penn State and Maryland Extension minimum (1.5 and 8 sq ft per hen)</td><td class=\"num\">"+g(n*1.5)+" sq ft</td><td class=\"num\">"+g(n*8)+" sq ft</td></tr>";
+    s+="<tr><td>Poultry Extension recommendation (3 to 4 and 10 sq ft per hen)</td><td class=\"num\">"+g(n*3)+" to "+g(n*4)+" sq ft</td><td class=\"num\">"+g(n*10)+" sq ft</td></tr>";
+    s+="<tr><td>This site's standard bird (4 and 10 sq ft per bird)</td><td class=\"num\">"+g(n*4)+" sq ft</td><td class=\"num\">"+g(n*10)+" sq ft</td></tr></table></div>";
+    var lo=Math.ceil(n/5),hi=Math.ceil(n/4);
+    s+="<p>Nesting boxes at one per 4 to 5 hens: "+(lo===hi?lo:lo+" to "+hi)+" (derived: hens divided by 5 and by 4, rounded up).</p>";
+    s+="<p class=\"small\">Floor and run areas are derived: hens times each rate.</p>";
+    out.innerHTML=s;
+  }
+  N.addEventListener("input",u);u();
+})();
+</script>
+
+<h2>Coop and run space for four chickens</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Allowance</th><th>Per bird</th><th>For 4 hens (derived)</th></tr>
+<tr><td><a href="https://extension.psu.edu/small-scale-poultry-housing/">Penn State Extension</a> and <a href="https://www.extension.umd.edu/resource/housing-requirements">University of Maryland Extension</a> minimum</td><td>1.5 sq ft inside; 8 sq ft run</td><td>6 sq ft inside (4 × 1.5); 32 sq ft run (4 × 8)</td></tr>
+<tr><td><a href="https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/">Poultry Extension</a> recommendation</td><td>3 to 4 sq ft inside; 10 sq ft outside</td><td>12 to 16 sq ft inside (4 × 3 to 4 × 4); 40 sq ft outside (4 × 10)</td></tr>
+<tr><td><a href="/chicken-coop-size-by-flock.html">This site's standard bird</a></td><td>4 sq ft inside; 10 sq ft run</td><td>16 sq ft inside (4 × 4); 40 sq ft run (4 × 10)</td></tr>
+</table></div>
+<p>The extension minimum is a floor. Poultry Extension recommends more room indoors and outdoors. This site's standard-bird allowance is at the upper end of the Poultry Extension indoor range and uses the same outdoor figure.</p>
+
+<h2>Nesting boxes for four hens</h2>
+<p>Our nesting page gives the published guidance as one nesting box per 4 to 5 hens. One box therefore covers four hens. The same page notes that its own calculator uses a tighter count; see <a href="/how-many-nesting-boxes-per-chicken.html">how many nesting boxes per chicken</a> for that chart.</p>
+
+<h2>A flock of three or four</h2><p>Both three and four hens fit within the published range for a single nesting box. The difference is floor and run space: each of those areas grows in proportion to the number of hens. For the step down, see the <a href="/best-chicken-coop-for-3-chickens.html">three-chicken coop page</a>.</p>
+
+<h2>Limits</h2>
+<p>Compare these figures with the coop's actual inside floor area and the area of its run when you build or measure. This page uses published space allowances and does not rank coop products. Local rules on flock size and coop placement vary, so check yours.</p>
+
+<h2>Related pages</h2>
+<p>Three hens need less, on <a href="/best-chicken-coop-for-3-chickens.html">best chicken coop for three chickens</a>.</p>
+<p>See every flock size on the <a href="/chicken-coop-size-by-flock.html">chicken coop size by flock chart</a>.</p>
+<p>Run area by bird is on <a href="/how-big-should-a-chicken-run-be.html">how big should a chicken run be</a>.</p>
+<p>Nest count scales on <a href="/how-many-nesting-boxes-per-chicken.html">how many nesting boxes per chicken</a>.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Penn State Extension, Small-Scale Poultry Housing. <a href="https://extension.psu.edu/small-scale-poultry-housing/">https://extension.psu.edu/small-scale-poultry-housing/</a>. Read December 29, 2026.</li>
+<li>University of Maryland Extension, Housing Requirements. <a href="https://www.extension.umd.edu/resource/housing-requirements">https://www.extension.umd.edu/resource/housing-requirements</a>. Read December 29, 2026.</li>
+<li>Poultry Extension, Space allowances in housing for small and backyard poultry flocks. <a href="https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/">https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/</a>. Read December 29, 2026.</li>
+<li>ChickenCoopCalc, poultry space requirements per bird. <a href="/poultry-space-requirements-data.html">Read on this site</a>. Read December 29, 2026.</li>
+<li>ChickenCoopCalc, chicken coop size by flock (site standard-bird allowance). <a href="/chicken-coop-size-by-flock.html">Read on this site</a>. Read December 29, 2026.</li>
+<li>ChickenCoopCalc, how many nesting boxes per chicken. <a href="/how-many-nesting-boxes-per-chicken.html">Read on this site</a>. Read December 29, 2026.</li>
+</ul>
+</main>
+<footer>Built by <a href="/about.html">Jeremy Panasuk</a> · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
